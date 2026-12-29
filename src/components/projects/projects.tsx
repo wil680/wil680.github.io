@@ -12,11 +12,11 @@ interface Project {
 export default function Projects() {
   const projects: Project[] = [
     {
-      name: "Coordinate",
+      name: "ReTell",
       description:
-        "A full-stack scheduling web app featuring secure Google login, a responsive calendar interface, and PostgreSQL-backed attendance tracking.",
-      technology: "Node.js, React.js, Javascript",
-      github: "https://github.com/wil680/coordinate",
+        "An incident response platform that turns scattered Sentry alerts, GitHub activity and Slack threads into a single live timeline, tracing each outage from the code change that caused it to the finished postmortem.",
+      technology: "Go, React, PostgreSQL",
+      github: "https://github.com/wil680/retell",
     },
     {
       name: "Auction Bid Processing System",
