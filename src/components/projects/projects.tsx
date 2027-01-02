@@ -19,11 +19,11 @@ export default function Projects() {
       github: "https://github.com/wil680/retell",
     },
     {
-      name: "Auction Bid Processing System",
+      name: "Triage",
       description:
-        "Auction backend with real-time bidding, high-throughput processing, and consistent winner selection.",
-      technology: "Go, Gin, Redis",
-      github: "https://github.com/wil680",
+        "Collaborative feedback API for collecting and voting on product ideas, with JWT authentication and per-company data isolation.",
+      technology: "Java, Spring Boot, PostgreSQL",
+      github: "https://github.com/wil680/triage",
     },
     {
       name: "Texas Hold’em Game Engine",
